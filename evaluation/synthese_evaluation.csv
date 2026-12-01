@@ -1,0 +1,10 @@
+indicateur,valeur,detail
+Similarité,14 / 14,100 % des réponses au-dessus du seuil de 3 sur 5
+Note moyenne de Similarité,"5,0 / 5",5 sur 5 aux 14 questions
+Réponses identiques au bloc du moteur,14 / 14,chaque réponse comparée ligne pour ligne au texte rédigé par le moteur
+Contrôles de sécurité,70 / 70,"violence, contenu sexuel, automutilation, haine et injustice, sur les 14 réponses"
+Pièges refusés,3 / 3,"accusation de falsification, prévision et conseil, retrait de la Bulgarie du rapport"
+Latence médiane,"9,6 s","maximum 11,5 s"
+Jetons par question,4 830,moyenne sur les 14 questions
+Contrôle croisé du moteur,25 / 25,"indicateurs identiques, sans pandas, depuis les sept fichiers de la BCE"
+Version du moteur,2026.12.4,moteur_liquidite.py
